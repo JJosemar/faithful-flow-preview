@@ -85,13 +85,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Responda a avaliação de 1 minuto e receba a receita personalizada do Mounjaro Roxo Japonês.",
+          "Responda à avaliação de um minuto e receba a receita personalizada do Mounjaro Roxo Japonês.",
       },
       { property: "og:title", content: "Avaliação de 1 Minuto - Mounjaro Roxo Japonês" },
       {
         property: "og:description",
         content:
-          "Responda a avaliação de 1 minuto e receba a receita personalizada do Mounjaro Roxo Japonês.",
+          "Responda à avaliação de um minuto e receba a receita personalizada do Mounjaro Roxo Japonês.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -112,7 +112,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="pt">
+    <html lang="pt-PT">
       <head>
         <HeadContent />
       </head>

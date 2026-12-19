@@ -6,9 +6,9 @@
     {
       "capability": "code",
       "source": "Static HTML/CSS/JavaScript export plus live source page",
-      "outcome": "The preview at / now renders the unmodified original app in a full-screen iframe.",
+      "outcome": "The 53-step front end now runs from the project copy; the existing forms, backend, and checkout still point to original external services.",
       "status": "partial",
-      "next_action": "A self-contained migration requires the complete source code, backend configuration and assets."
+      "next_action": "Migrate or confirm the external backend and checkout before publishing."
     },
     {
       "capability": "schema",
@@ -48,16 +48,16 @@
     {
       "capability": "external_providers",
       "source": "Live page and bundled references indicate UTMify, ConverteAI, an external checkout and a Lovable Cloud backend",
-      "outcome": "The original page remains live in the iframe; initial quiz navigation was verified, but submissions and checkout were not tested.",
+      "outcome": "Original backend, UTM tracking, video, and checkout references are preserved from the export; payment amount and phone handling remain unconfirmed.",
       "status": "partial",
-      "next_action": "Verify remaining flows only with an approved safe test environment."
+      "next_action": "Confirm the checkout amount and Portugal phone handling before enabling sales."
     },
     {
       "capability": "public_endpoints",
       "source": "Bundled routes reference the original app and back-monjaroxo-ao.lovable.app",
-      "outcome": "Original app runtime is accessed through the iframe; only initial quiz screens were tested.",
+      "outcome": "The copied front end still calls the original backend endpoint.",
       "status": "partial",
-      "next_action": "Full endpoint verification requires the complete source and a safe test setup."
+      "next_action": "Migrate or explicitly approve keeping the source backend before publishing."
     },
     {
       "capability": "callbacks",
@@ -97,9 +97,16 @@
     {
       "capability": "verification",
       "source": "Preview not yet created",
-      "outcome": "Playwright confirmed the original start screen, campaign query forwarding, and navigation to the first question.",
+      "outcome": "The original embedded version was previously checked; the current local copy has not been tested, as requested.",
+      "status": "pending",
+      "next_action": "User requested no tests; run checks only after they authorize testing."
+    },
+    {
+      "capability": "localization",
+      "source": "User selected Portugal and supplied the price and phone code",
+      "outcome": "Front-end text uses PT-PT and the visible phone prefix uses 🇵🇹 +351; the offer amount is held pending checkout confirmation.",
       "status": "partial",
-      "next_action": "Data submission and checkout are unverified."
+      "next_action": "Confirm the external checkout charges 9,90 € before changing the displayed offer."
     }
   ]
 }

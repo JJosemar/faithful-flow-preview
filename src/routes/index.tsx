@@ -1,8 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-const sourceSite = "https://monjaroxo-ao.lovable.app";
 const description =
-  "Responda a avaliação de 1 minuto e receba a receita personalizada do Mounjaro Roxo Japonês.";
+  "Responda à avaliação de um minuto e receba a receita personalizada do Mounjaro Roxo Japonês.";
 const coverImage =
   "https://monjaroxo-ao.lovable.app/site-assets/mounjaro-roxo-japones-capa.webp";
 
@@ -30,7 +29,7 @@ function Index() {
     <main aria-label="Avaliação de 1 Minuto - Mounjaro Roxo Japonês">
       <iframe
         title="Avaliação de 1 Minuto - Mounjaro Roxo Japonês"
-        src={`${sourceSite}${search}${hash}`}
+        src={`/monjaroxo-copy/index.html${search}${hash}`}
         allow="autoplay; fullscreen; picture-in-picture"
         style={{
           position: "fixed",

@@ -1,3 +1,5 @@
 # Open tasks
 
-- [ ] Create a self-contained Monjaroxo migration if requested; this needs the complete source/backend export, all referenced assets, and applicable data exports. The current preview embeds the original published app unchanged.
+- [ ] Confirm the original external checkout is configured for 9,90 € and the backend handles Portuguese +351 contacts; the ZIP does not include that configuration.
+- [ ] Receive the replacement images from the user before swapping the existing imagery.
+- [ ] Run tests only after the user authorizes them; testing was explicitly deferred.

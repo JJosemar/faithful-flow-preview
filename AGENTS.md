@@ -30,4 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Migration architecture
-- Keep the original Monjaroxo published app in a full-viewport iframe at `/`; the attached ZIP omits assets and backend code, so this preserves the original runtime without edits.
+- Serve the locally editable Monjaroxo static front end from `public/monjaroxo-copy`; its forms, backend, and checkout still depend on the original external services until they are explicitly migrated.
