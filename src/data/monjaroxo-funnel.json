@@ -2356,7 +2356,7 @@
         "label": "QUERO A RECEITA!",
         "to": "s69-oferta",
         "pulse": true,
-        "delay": 150
+        "delay": 120
       }
     ]
   },
