@@ -1388,9 +1388,11 @@
   if(!root||window.__exitOfferInstalled)return;
   window.__exitOfferInstalled=true;
   var shown=false, dismissed=false, bypassBack=false, historyArmed=false;
+  var previousBodyOverflow='';
   function showOffer(){
     if(shown||dismissed)return;
     shown=true;
+    previousBodyOverflow=document.body.style.overflow;
     root.dataset.open='true';
     root.setAttribute('aria-hidden','false');
     document.body.style.overflow='hidden';
@@ -1400,7 +1402,7 @@
   function closeOffer(){
     root.dataset.open='false';
     root.setAttribute('aria-hidden','true');
-    document.body.style.overflow='';
+    document.body.style.overflow=previousBodyOverflow;
     dismissed=true;
   }
   document.getElementById('exit-offer-dismiss').addEventListener('click',function(){
@@ -1416,18 +1418,18 @@
     historyArmed=true;
     window.addEventListener('popstate',function(){
       if(bypassBack){bypassBack=false;historyArmed=false;return;}
-      if(!dismissed){showOffer();history.pushState({exitOfferGuard:true},'',location.href);}
-      else historyArmed=false;
+      // Intercepta apenas a primeira tentativa de voltar; não empilha estados repetidamente.
+      if(!dismissed&&!shown){
+        showOffer();
+        history.pushState({exitOfferGuard:true},'',location.href);
+      }else{
+        historyArmed=false;
+      }
     });
   }catch(e){}
   // Computador: intenção de saída pelo topo da janela.
   document.addEventListener('mouseout',function(e){
     if(e.clientY<=0&&e.relatedTarget===null)showOffer();
-  });
-  // Se a pessoa regressar à página depois de alternar de aplicação/aba no telemóvel.
-  document.addEventListener('visibilitychange',function(){
-    if(document.visibilityState==='visible'&&window.__exitOfferWasHidden){showOffer();window.__exitOfferWasHidden=false;}
-    if(document.visibilityState==='hidden')window.__exitOfferWasHidden=true;
   });
 })();
 </script><style id="funnel-page-scroll-fix">
