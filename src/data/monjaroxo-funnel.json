@@ -50,7 +50,7 @@
       },
       {
         "type": "text",
-        "html": "<p class=\"ql-align-center\">Responda a umas perguntas rápidas para montarmos o <strong style=\"color: rgb(147, 51, 234);\">o seu plano personalizado!</strong></p>"
+        "html": "<p class=\"ql-align-center\">Responda a umas perguntas rápidas para montarmos <strong style=\"color: rgb(147, 51, 234);\">o seu plano personalizado!</strong></p>"
       },
       {
         "type": "button",
@@ -1282,7 +1282,7 @@
     "layers": [
       {
         "type": "loading",
-        "title": "Estamos a criar o o seu plano personalizado!",
+        "title": "Estamos a criar o seu plano personalizado!",
         "seconds": 8,
         "to": "s46-etapa-25",
         "showTitle": true,
@@ -1313,7 +1313,7 @@
     "layers": [
       {
         "type": "loading",
-        "title": "Estamos a criar o o seu plano personalizado!",
+        "title": "Estamos a criar o seu plano personalizado!",
         "seconds": 8,
         "to": "s47-c-pia-etapa-25",
         "showTitle": true,
@@ -1507,7 +1507,7 @@
       },
       {
         "type": "alert",
-        "html": "<p><strong>⚠️&nbsp;O o seu corpo&nbsp;precisa&nbsp;de&nbsp;um&nbsp;impulso&nbsp;natural&nbsp;para&nbsp;acelerar&nbsp;o&nbsp;emagrecimento!</strong></p><p><strong>Se sente&nbsp;que&nbsp;seu&nbsp;metabolismo&nbsp;está&nbsp;lento&nbsp;e&nbsp;a&nbsp;perda&nbsp;de&nbsp;peso&nbsp;parece&nbsp;impossível,&nbsp;pode&nbsp;ser&nbsp;que&nbsp;seu&nbsp;organismo&nbsp;esteja a acumular&nbsp;toxinas&nbsp;e&nbsp;retendo&nbsp;líquidos,&nbsp;dificultando&nbsp;os&nbsp;resultados.&nbsp;Isso&nbsp;pode&nbsp;causar:</strong></p><p><strong>❌&nbsp;Inchaço&nbsp;e&nbsp;retenção&nbsp;de&nbsp;líquidos.</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;queimar&nbsp;gordura.</strong></p><p><strong>❌&nbsp;Sensação&nbsp;de&nbsp;cansaço&nbsp;e&nbsp;falta&nbsp;de&nbsp;energia.</strong></p><p><strong>💡&nbsp;Mas&nbsp;pode&nbsp;mudar&nbsp;isso!</strong></p><p><strong>Com&nbsp;a&nbsp;combinação&nbsp;certa&nbsp;do Mounjaro Roxo Japonês,&nbsp;é&nbsp;possível&nbsp;acelerar&nbsp;o&nbsp;metabolismo,&nbsp;reduzir&nbsp;o&nbsp;inchaço&nbsp;e&nbsp;estimular&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;de&nbsp;forma&nbsp;saudável.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;transformar&nbsp;seu&nbsp;corpo&nbsp;com&nbsp;o&nbsp;poder&nbsp;do Mounjaro Roxo Japonês!</strong></p>",
+        "html": "<p><strong>⚠️&nbsp;O seu corpo&nbsp;precisa&nbsp;de&nbsp;um&nbsp;impulso&nbsp;natural&nbsp;para&nbsp;acelerar&nbsp;o&nbsp;emagrecimento!</strong></p><p><strong>Se sente&nbsp;que&nbsp;seu&nbsp;metabolismo&nbsp;está&nbsp;lento&nbsp;e&nbsp;a&nbsp;perda&nbsp;de&nbsp;peso&nbsp;parece&nbsp;impossível,&nbsp;pode&nbsp;ser&nbsp;que&nbsp;seu&nbsp;organismo&nbsp;esteja a acumular&nbsp;toxinas&nbsp;e&nbsp;retendo&nbsp;líquidos,&nbsp;dificultando&nbsp;os&nbsp;resultados.&nbsp;Isso&nbsp;pode&nbsp;causar:</strong></p><p><strong>❌&nbsp;Inchaço&nbsp;e&nbsp;retenção&nbsp;de&nbsp;líquidos.</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;queimar&nbsp;gordura.</strong></p><p><strong>❌&nbsp;Sensação&nbsp;de&nbsp;cansaço&nbsp;e&nbsp;falta&nbsp;de&nbsp;energia.</strong></p><p><strong>💡&nbsp;Mas&nbsp;pode&nbsp;mudar&nbsp;isso!</strong></p><p><strong>Com&nbsp;a&nbsp;combinação&nbsp;certa&nbsp;do Mounjaro Roxo Japonês,&nbsp;é&nbsp;possível&nbsp;acelerar&nbsp;o&nbsp;metabolismo,&nbsp;reduzir&nbsp;o&nbsp;inchaço&nbsp;e&nbsp;estimular&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;de&nbsp;forma&nbsp;saudável.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;transformar&nbsp;seu&nbsp;corpo&nbsp;com&nbsp;o&nbsp;poder&nbsp;do Mounjaro Roxo Japonês!</strong></p>",
         "when": [
           [
             {
@@ -1538,7 +1538,7 @@
       },
       {
         "type": "alert",
-        "html": "<p><strong>⚠️&nbsp;O o seu metabolismo&nbsp;pode&nbsp;estar a sabotá-lo&nbsp;sem&nbsp;que se aperceba!</strong></p><p><strong>Mesmo&nbsp;estando&nbsp;no&nbsp;peso&nbsp;normal,&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;estar a reter&nbsp;toxinas&nbsp;e&nbsp;trabalhando&nbsp;de&nbsp;forma&nbsp;mais&nbsp;lenta,&nbsp;dificultando&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;e&nbsp;deixando-o&nbsp;com&nbsp;menos&nbsp;energia.</strong></p><p><strong>🚨&nbsp;Alguns&nbsp;sinais&nbsp;de&nbsp;alerta:</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;emagrecer.</strong></p><p><strong>❌&nbsp;Cansaço&nbsp;constante&nbsp;e&nbsp;sensação&nbsp;de&nbsp;inchaço.</strong></p><p><strong>❌&nbsp;Acúmulo&nbsp;de&nbsp;gordura&nbsp;em&nbsp;áreas&nbsp;específicas&nbsp;do&nbsp;corpo.</strong></p><p><strong>💡&nbsp;Com&nbsp;o Mounjaro Roxo Japonês&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;acelerar&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;naturalmente!</strong></p><p><strong>A&nbsp;combinação&nbsp;ideal&nbsp;de&nbsp;ingredientes&nbsp;pode&nbsp;ativar&nbsp;seu&nbsp;metabolismo,&nbsp;reduzir&nbsp;a&nbsp;retenção&nbsp;de&nbsp;líquidos&nbsp;e&nbsp;aumentar&nbsp;sua&nbsp;disposição.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;o Mounjaro Roxo Japonês&nbsp;pode&nbsp;transformar&nbsp;seu&nbsp;corpo!</strong></p>",
+        "html": "<p><strong>⚠️&nbsp;O seu metabolismo&nbsp;pode&nbsp;estar a sabotá-lo&nbsp;sem&nbsp;que se aperceba!</strong></p><p><strong>Mesmo&nbsp;estando&nbsp;no&nbsp;peso&nbsp;normal,&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;estar a reter&nbsp;toxinas&nbsp;e&nbsp;trabalhando&nbsp;de&nbsp;forma&nbsp;mais&nbsp;lenta,&nbsp;dificultando&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;e&nbsp;deixando-o&nbsp;com&nbsp;menos&nbsp;energia.</strong></p><p><strong>🚨&nbsp;Alguns&nbsp;sinais&nbsp;de&nbsp;alerta:</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;emagrecer.</strong></p><p><strong>❌&nbsp;Cansaço&nbsp;constante&nbsp;e&nbsp;sensação&nbsp;de&nbsp;inchaço.</strong></p><p><strong>❌&nbsp;Acúmulo&nbsp;de&nbsp;gordura&nbsp;em&nbsp;áreas&nbsp;específicas&nbsp;do&nbsp;corpo.</strong></p><p><strong>💡&nbsp;Com&nbsp;o Mounjaro Roxo Japonês&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;acelerar&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;naturalmente!</strong></p><p><strong>A&nbsp;combinação&nbsp;ideal&nbsp;de&nbsp;ingredientes&nbsp;pode&nbsp;ativar&nbsp;seu&nbsp;metabolismo,&nbsp;reduzir&nbsp;a&nbsp;retenção&nbsp;de&nbsp;líquidos&nbsp;e&nbsp;aumentar&nbsp;sua&nbsp;disposição.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;o Mounjaro Roxo Japonês&nbsp;pode&nbsp;transformar&nbsp;seu&nbsp;corpo!</strong></p>",
         "when": [
           [
             {
@@ -1775,7 +1775,7 @@
       },
       {
         "type": "alert",
-        "html": "<p><strong>⚠️&nbsp;O o seu corpo&nbsp;precisa&nbsp;de&nbsp;um&nbsp;impulso&nbsp;natural&nbsp;para&nbsp;acelerar&nbsp;o&nbsp;emagrecimento!</strong></p><p><strong>Se sente&nbsp;que&nbsp;seu&nbsp;metabolismo&nbsp;está&nbsp;lento&nbsp;e&nbsp;a&nbsp;perda&nbsp;de&nbsp;peso&nbsp;parece&nbsp;impossível,&nbsp;pode&nbsp;ser&nbsp;que&nbsp;seu&nbsp;organismo&nbsp;esteja a acumular&nbsp;toxinas&nbsp;e&nbsp;retendo&nbsp;líquidos,&nbsp;dificultando&nbsp;os&nbsp;resultados.&nbsp;Isso&nbsp;pode&nbsp;causar:</strong></p><p><strong>❌&nbsp;Inchaço&nbsp;e&nbsp;retenção&nbsp;de&nbsp;líquidos.</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;queimar&nbsp;gordura.</strong></p><p><strong>❌&nbsp;Sensação&nbsp;de&nbsp;cansaço&nbsp;e&nbsp;falta&nbsp;de&nbsp;energia.</strong></p><p><strong>💡&nbsp;Mas&nbsp;pode&nbsp;mudar&nbsp;isso!</strong></p><p><strong>Com&nbsp;a&nbsp;combinação&nbsp;certa&nbsp;do Mounjaro Roxo Japonês,&nbsp;é&nbsp;possível&nbsp;acelerar&nbsp;o&nbsp;metabolismo,&nbsp;reduzir&nbsp;o&nbsp;inchaço&nbsp;e&nbsp;estimular&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;de&nbsp;forma&nbsp;saudável.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;transformar&nbsp;seu&nbsp;corpo&nbsp;com&nbsp;o&nbsp;poder&nbsp;do Mounjaro Roxo Japonês!</strong></p>",
+        "html": "<p><strong>⚠️&nbsp;O seu corpo&nbsp;precisa&nbsp;de&nbsp;um&nbsp;impulso&nbsp;natural&nbsp;para&nbsp;acelerar&nbsp;o&nbsp;emagrecimento!</strong></p><p><strong>Se sente&nbsp;que&nbsp;seu&nbsp;metabolismo&nbsp;está&nbsp;lento&nbsp;e&nbsp;a&nbsp;perda&nbsp;de&nbsp;peso&nbsp;parece&nbsp;impossível,&nbsp;pode&nbsp;ser&nbsp;que&nbsp;seu&nbsp;organismo&nbsp;esteja a acumular&nbsp;toxinas&nbsp;e&nbsp;retendo&nbsp;líquidos,&nbsp;dificultando&nbsp;os&nbsp;resultados.&nbsp;Isso&nbsp;pode&nbsp;causar:</strong></p><p><strong>❌&nbsp;Inchaço&nbsp;e&nbsp;retenção&nbsp;de&nbsp;líquidos.</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;queimar&nbsp;gordura.</strong></p><p><strong>❌&nbsp;Sensação&nbsp;de&nbsp;cansaço&nbsp;e&nbsp;falta&nbsp;de&nbsp;energia.</strong></p><p><strong>💡&nbsp;Mas&nbsp;pode&nbsp;mudar&nbsp;isso!</strong></p><p><strong>Com&nbsp;a&nbsp;combinação&nbsp;certa&nbsp;do Mounjaro Roxo Japonês,&nbsp;é&nbsp;possível&nbsp;acelerar&nbsp;o&nbsp;metabolismo,&nbsp;reduzir&nbsp;o&nbsp;inchaço&nbsp;e&nbsp;estimular&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;de&nbsp;forma&nbsp;saudável.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;transformar&nbsp;seu&nbsp;corpo&nbsp;com&nbsp;o&nbsp;poder&nbsp;do Mounjaro Roxo Japonês!</strong></p>",
         "when": [
           [
             {
@@ -1806,7 +1806,7 @@
       },
       {
         "type": "alert",
-        "html": "<p><strong>⚠️&nbsp;O o seu metabolismo&nbsp;pode&nbsp;estar a sabotá-lo&nbsp;sem&nbsp;que se aperceba!</strong></p><p><strong>Mesmo&nbsp;estando&nbsp;no&nbsp;peso&nbsp;normal,&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;estar a reter&nbsp;toxinas&nbsp;e&nbsp;trabalhando&nbsp;de&nbsp;forma&nbsp;mais&nbsp;lenta,&nbsp;dificultando&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;e&nbsp;deixando-o&nbsp;com&nbsp;menos&nbsp;energia.</strong></p><p><strong>🚨&nbsp;Alguns&nbsp;sinais&nbsp;de&nbsp;alerta:</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;emagrecer.</strong></p><p><strong>❌&nbsp;Cansaço&nbsp;constante&nbsp;e&nbsp;sensação&nbsp;de&nbsp;inchaço.</strong></p><p><strong>❌&nbsp;Acúmulo&nbsp;de&nbsp;gordura&nbsp;em&nbsp;áreas&nbsp;específicas&nbsp;do&nbsp;corpo.</strong></p><p><strong>💡&nbsp;Com&nbsp;o Mounjaro Roxo Japonês,&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;acelerar&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;naturalmente!</strong></p><p><strong>A&nbsp;combinação&nbsp;ideal&nbsp;de&nbsp;ingredientes&nbsp;pode&nbsp;ativar&nbsp;seu&nbsp;metabolismo,&nbsp;reduzir&nbsp;a&nbsp;retenção&nbsp;de&nbsp;líquidos&nbsp;e&nbsp;aumentar&nbsp;sua&nbsp;disposição.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;o Mounjaro Roxo Japonês&nbsp;pode&nbsp;transformar&nbsp;seu&nbsp;corpo!</strong></p>",
+        "html": "<p><strong>⚠️&nbsp;O seu metabolismo&nbsp;pode&nbsp;estar a sabotá-lo&nbsp;sem&nbsp;que se aperceba!</strong></p><p><strong>Mesmo&nbsp;estando&nbsp;no&nbsp;peso&nbsp;normal,&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;estar a reter&nbsp;toxinas&nbsp;e&nbsp;trabalhando&nbsp;de&nbsp;forma&nbsp;mais&nbsp;lenta,&nbsp;dificultando&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;e&nbsp;deixando-o&nbsp;com&nbsp;menos&nbsp;energia.</strong></p><p><strong>🚨&nbsp;Alguns&nbsp;sinais&nbsp;de&nbsp;alerta:</strong></p><p><strong>❌&nbsp;Metabolismo&nbsp;lento&nbsp;e&nbsp;dificuldade&nbsp;para&nbsp;emagrecer.</strong></p><p><strong>❌&nbsp;Cansaço&nbsp;constante&nbsp;e&nbsp;sensação&nbsp;de&nbsp;inchaço.</strong></p><p><strong>❌&nbsp;Acúmulo&nbsp;de&nbsp;gordura&nbsp;em&nbsp;áreas&nbsp;específicas&nbsp;do&nbsp;corpo.</strong></p><p><strong>💡&nbsp;Com&nbsp;o Mounjaro Roxo Japonês,&nbsp;seu&nbsp;corpo&nbsp;pode&nbsp;acelerar&nbsp;a&nbsp;queima&nbsp;de&nbsp;gordura&nbsp;naturalmente!</strong></p><p><strong>A&nbsp;combinação&nbsp;ideal&nbsp;de&nbsp;ingredientes&nbsp;pode&nbsp;ativar&nbsp;seu&nbsp;metabolismo,&nbsp;reduzir&nbsp;a&nbsp;retenção&nbsp;de&nbsp;líquidos&nbsp;e&nbsp;aumentar&nbsp;sua&nbsp;disposição.</strong></p><p><strong>🔽&nbsp;Descubra&nbsp;agora&nbsp;como&nbsp;o Mounjaro Roxo Japonês&nbsp;pode&nbsp;transformar&nbsp;seu&nbsp;corpo!</strong></p>",
         "when": [
           [
             {
@@ -2178,7 +2178,7 @@
     "layers": [
       {
         "type": "text",
-        "html": "<h2 class=\"ql-align-center\"><strong>Escreva o seu número de WhatsApp para receber o o seu plano personalizado</strong></h2>"
+        "html": "<h2 class=\"ql-align-center\"><strong>Escreva o seu número de WhatsApp para receber o seu plano personalizado</strong></h2>"
       },
       {
         "type": "field",
@@ -2205,7 +2205,7 @@
     "layers": [
       {
         "type": "text",
-        "html": "<h2 class=\"ql-align-center\"><strong>Escreva o seu número de WhatsApp para receber o o seu plano personalizado</strong></h2>"
+        "html": "<h2 class=\"ql-align-center\"><strong>Escreva o seu número de WhatsApp para receber o seu plano personalizado</strong></h2>"
       },
       {
         "type": "field",
