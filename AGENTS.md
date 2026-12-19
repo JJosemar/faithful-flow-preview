@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Migration architecture
+- Keep the original Monjaroxo published app in a full-viewport iframe at `/`; the attached ZIP omits assets and backend code, so this preserves the original runtime without edits.

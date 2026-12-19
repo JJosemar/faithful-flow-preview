@@ -1,0 +1,105 @@
+{
+  "source": "code-archive",
+  "source_archive": "saveweb2zip-com-monjaroxo-ao-lovable-app.zip",
+  "source_site": "https://monjaroxo-ao.lovable.app",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "Static HTML/CSS/JavaScript export plus live source page",
+      "outcome": "The preview at / now renders the unmodified original app in a full-screen iframe.",
+      "status": "partial",
+      "next_action": "A self-contained migration requires the complete source code, backend configuration and assets."
+    },
+    {
+      "capability": "schema",
+      "source": "No schema files; bundled code references a Lovable Cloud project",
+      "outcome": "Not migrated from this export",
+      "status": "pending",
+      "next_action": "Obtain full source/schema if an independent migration is required"
+    },
+    {
+      "capability": "records",
+      "source": "No record export attached",
+      "outcome": "No records migrated",
+      "status": "pending",
+      "next_action": "Request original data export only if the app is to be made independent"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "No user export or sign-in screen detected in the archive",
+      "outcome": "Not migrated; source auth state remains unverified",
+      "status": "pending",
+      "next_action": "Obtain source auth/user export if applicable and migrate only for an independent app"
+    },
+    {
+      "capability": "authorization",
+      "source": "No policy or authorization export attached",
+      "outcome": "Not migrated; original app remains the runtime source",
+      "status": "pending",
+      "next_action": "Obtain source access rules if an independent migration is required"
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "ZIP contains 20 files, including 2 images and font files; many referenced media assets are absent",
+      "outcome": "The ZIP is incomplete, while the live original supplies assets during preview.",
+      "status": "partial",
+      "next_action": "Provide the complete asset export for a self-contained copy."
+    },
+    {
+      "capability": "external_providers",
+      "source": "Live page and bundled references indicate UTMify, ConverteAI, an external checkout and a Lovable Cloud backend",
+      "outcome": "The original page remains live in the iframe; initial quiz navigation was verified, but submissions and checkout were not tested.",
+      "status": "partial",
+      "next_action": "Verify remaining flows only with an approved safe test environment."
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "Bundled routes reference the original app and back-monjaroxo-ao.lovable.app",
+      "outcome": "Original app runtime is accessed through the iframe; only initial quiz screens were tested.",
+      "status": "partial",
+      "next_action": "Full endpoint verification requires the complete source and a safe test setup."
+    },
+    {
+      "capability": "callbacks",
+      "source": "No callback configuration detected in the archive",
+      "outcome": "Not changed",
+      "status": "unverified",
+      "next_action": "Confirm from full source if independent migration is requested"
+    },
+    {
+      "capability": "webhooks",
+      "source": "No webhook configuration detected in the archive",
+      "outcome": "Not changed",
+      "status": "unverified",
+      "next_action": "Confirm from full source if independent migration is requested"
+    },
+    {
+      "capability": "schedules",
+      "source": "No scheduled jobs detected in the archive",
+      "outcome": "Not changed",
+      "status": "unverified",
+      "next_action": "Confirm from full source if independent migration is requested"
+    },
+    {
+      "capability": "secrets",
+      "source": "No environment variable names or secret files detected",
+      "outcome": "No secrets copied",
+      "status": "not_applicable",
+      "next_action": "None for the embedded experience"
+    },
+    {
+      "capability": "cutover",
+      "source": "The original public app remains live",
+      "outcome": "No cutover performed",
+      "status": "pending",
+      "next_action": "A self-contained migration needs complete source, assets, backend configuration and any required exports"
+    },
+    {
+      "capability": "verification",
+      "source": "Preview not yet created",
+      "outcome": "Playwright confirmed the original start screen, campaign query forwarding, and navigation to the first question.",
+      "status": "partial",
+      "next_action": "Data submission and checkout are unverified."
+    }
+  ]
+}
