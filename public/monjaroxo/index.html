@@ -1430,4 +1430,16 @@
     if(document.visibilityState==='hidden')window.__exitOfferWasHidden=true;
   });
 })();
-</script></body></html>
+</script><style id="funnel-page-scroll-fix">
+/* Garante scroll vertical na página em desktop e dispositivos móveis. */
+html, body {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+}
+body { overscroll-behavior-y: auto; }
+#exit-offer-root { touch-action: pan-y; }
+</style></body></html>
