@@ -30,4 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Migration architecture
-- Serve the locally editable Monjaroxo static front end from `public/monjaroxo-copy`; its forms, backend, and checkout still depend on the original external services until they are explicitly migrated.
+- Serve the single main Portugal front end from `public/monjaroxo` through the root page; boot its existing funnel component directly in the static document because the archive has no TanStack SSR hydration state. Keep the user-selected ClickPay checkout and the existing external form services until explicitly migrated.

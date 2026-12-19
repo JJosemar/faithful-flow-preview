@@ -29,7 +29,7 @@ function Index() {
     <main aria-label="Avaliação de 1 Minuto - Mounjaro Roxo Japonês">
       <iframe
         title="Avaliação de 1 Minuto - Mounjaro Roxo Japonês"
-        src={`/monjaroxo-copy/index.html${search}${hash}`}
+        src={`/monjaroxo/index.html${search}${hash}`}
         allow="autoplay; fullscreen; picture-in-picture"
         style={{
           position: "fixed",
