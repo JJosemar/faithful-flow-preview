@@ -30,4 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Migration architecture
-- Serve the single main Portugal front end from `public/monjaroxo` through the root page; boot its existing funnel component directly in the static document because the archive has no TanStack SSR hydration state. Keep the user-selected ClickPay checkout and the existing external form services until explicitly migrated.
+- Serve the single main Portugal front end from `public/monjaroxo` through the root page; boot its existing funnel component through a dedicated static entry module, with the runtime kept free of auto-mount side effects, because the archive has no TanStack SSR hydration state and circular entry imports must not control startup. Keep the user-selected ClickPay checkout and the existing external form services until explicitly migrated.
