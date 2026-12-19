@@ -902,7 +902,7 @@
       },
       {
         "type": "text",
-        "html": "<p class=\"ql-align-center\"><strong>A semanas do Natal e da Passagem de Ano: Receita caseira do Mounjaro Roxo Japonês ganha destaque como alternativa natural a remédios caros para quem procura emagrecer rápido.</strong></p>"
+        "html": "<p class=\"ql-align-center\"><strong><mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">A semanas do Natal e da Passagem de Ano:</mark> Receita caseira do <mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">Mounjaro Roxo Japonês</mark> ganha destaque como <mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">alternativa natural</mark> a remédios caros <mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">para quem procura emagrecer rápido.</mark></strong></p>"
       },
       {
         "type": "button",
@@ -989,7 +989,7 @@
       },
       {
         "type": "text",
-        "html": "<p class=\"ql-align-center\"><strong>A semanas do Natal e da Passagem de Ano: Receita caseira do Mounjaro Roxo Japonês ganha destaque como alternativa natural a remédios caros para quem procura emagrecer rápido.</strong></p>"
+        "html": "<p class=\"ql-align-center\"><strong><mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">A semanas do Natal e da Passagem de Ano:</mark> Receita caseira do <mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">Mounjaro Roxo Japonês</mark> ganha destaque como <mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">alternativa natural</mark> a remédios caros <mark style="background-color:#ffeb3b;color:inherit;padding:0 2px;border-radius:2px;">para quem procura emagrecer rápido.</mark></strong></p>"
       },
       {
         "type": "button",
