@@ -1404,8 +1404,8 @@
     dismissed=true;
   }
   document.getElementById('exit-offer-dismiss').addEventListener('click',function(){
-    closeOffer();
-    if(historyArmed){bypassBack=true;history.back();}
+    // Em vez de devolver a pessoa ao site externo de origem, encaminha-a para o checkout.
+    window.location.href='https://pay.clickpayon.com/00529b46-368e-4074-8248-517c07c009ee';
   });
   document.addEventListener('keydown',function(e){
     if(e.key==='Escape'&&root.dataset.open==='true')closeOffer();
