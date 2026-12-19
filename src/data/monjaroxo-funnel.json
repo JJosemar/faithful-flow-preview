@@ -371,7 +371,7 @@
     "layers": [
       {
         "type": "text",
-        "html": "<h2 class=\"ql-align-center\"><strong>Que parte do o seu corpo gostaria de trabalhar primeiro?</strong></h2><p class=\"ql-align-center\">Escolha as opções que quiser e carregue em “Continuar”.</p>"
+        "html": "<h2 class=\"ql-align-center\"><strong>Que parte do seu corpo gostaria de trabalhar primeiro?</strong></h2><p class=\"ql-align-center\">Escolha as opções que quiser e carregue em “Continuar”.</p>"
       },
       {
         "type": "options",
@@ -465,7 +465,7 @@
     "layers": [
       {
         "type": "text",
-        "html": "<h2 class=\"ql-align-center\"><strong>Que parte do o seu corpo gostaria de trabalhar primeiro?</strong></h2><p class=\"ql-align-center\">Escolha as opções que quiser e carregue em “Continuar”.</p>"
+        "html": "<h2 class=\"ql-align-center\"><strong>Que parte do seu corpo gostaria de trabalhar primeiro?</strong></h2><p class=\"ql-align-center\">Escolha as opções que quiser e carregue em “Continuar”.</p>"
       },
       {
         "type": "options",
@@ -834,7 +834,7 @@
     "layers": [
       {
         "type": "text",
-        "html": "<h2 class=\"ql-align-center\"><br></h2><h2 class=\"ql-align-center\"><strong>{{nome01}}, quais destes benefícios gostaria de ter?</strong></h2><p class=\"ql-align-center\"><u>Vamos personalizar a sua receita com base no o seu corpo.</u></p>"
+        "html": "<h2 class=\"ql-align-center\"><br></h2><h2 class=\"ql-align-center\"><strong>{{nome01}}, quais destes benefícios gostaria de ter?</strong></h2><p class=\"ql-align-center\"><u>Vamos personalizar a sua receita com base no seu corpo.</u></p>"
       },
       {
         "type": "options",
@@ -921,7 +921,7 @@
     "layers": [
       {
         "type": "text",
-        "html": "<h2 class=\"ql-align-center\"><br></h2><h2 class=\"ql-align-center\"><strong>{{nome02}}, quais destes benefícios gostaria de ter?</strong></h2><p class=\"ql-align-center\"><u>Vamos personalizar a sua receita com base no o seu corpo.</u></p>"
+        "html": "<h2 class=\"ql-align-center\"><br></h2><h2 class=\"ql-align-center\"><strong>{{nome02}}, quais destes benefícios gostaria de ter?</strong></h2><p class=\"ql-align-center\"><u>Vamos personalizar a sua receita com base no seu corpo.</u></p>"
       },
       {
         "type": "options",
@@ -1290,7 +1290,7 @@
         "showProgress": true,
         "messages": [
           "A analisar o seu peso e a sua altura…",
-          "A ajustar a receita do Mounjaro Roxo ao o seu objetivo…",
+          "A ajustar a receita do Mounjaro Roxo ao seu objetivo…",
           "A organizar o seu percurso de 30 dias…"
         ]
       },
@@ -1321,7 +1321,7 @@
         "showProgress": true,
         "messages": [
           "A analisar o seu peso e a sua altura…",
-          "A ajustar a receita do Mounjaro Roxo ao o seu objetivo…",
+          "A ajustar a receita do Mounjaro Roxo ao seu objetivo…",
           "A organizar o seu percurso de 30 dias…"
         ]
       },
